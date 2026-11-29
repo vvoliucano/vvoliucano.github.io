@@ -29,6 +29,8 @@
       <i>{{ pub.venue }}.</i>
       {% if pub.volume %}
         {{ pub.volume }}({{ pub.number }}):{{ pub.pages }},
+      {% elsif pub.pages %}
+        pp. {{ pub.pages }},
       {%- endif -%}
       {% if pub.accept %}Accepted, {% endif %}
       {{ pub.year }}.

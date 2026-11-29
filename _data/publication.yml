@@ -15,10 +15,12 @@
   venue_tags:
     - TVCG
   year: "2026"
-  accept: true
+  pages: 1-14
+  doi: 10.1109/TVCG.2026.3757169
   image: 26_datarecycle.png
   highlight: 1
-  pdf: /assets/paper/26-datarecycle.pdf
+  pdf: https://arxiv.org/pdf/2611.29206
+  arxiv: "2611.29206"
   link: /projects/datarecycle/
   abstract: >-
     The web contains vast amounts of scattered quantitative evidence that is difficult to organize into comparable and verifiable structures. Yet its unstructured, sparse, and sometimes conflicting nature makes a systematic distillation costly and error-prone. Existing approaches force users to make a trade-off: search engines return document lists that require labor-intensive extraction and reconciliation, while generative AI systems produce fluent summaries that obscure data provenance, introduce reporting bias, and hide inconsistencies. We present DataRecycle, an interactive system that helps transform scattered web evidence into structured tables of comparable numerical facts. Given a user's query or statement, DataRecycle decomposes it into entities and attributes, retrieves candidate evidence, and organizes scattered, potentially conflicting records in a table-based evidence view. To address key challenges in automated data distillation (i.e., incomplete retrieval, untraceable generation, sparse data distribution, and multi-source inconsistency), DataRecycle adopts an ontology-guided, top-down data acquisition strategy, visualizes the recorded lineage from retrieved snippets to extracted values, and aligns heterogeneous data across dimensions such as time, definition, and scale. We evaluate DataRecycle through module-level experiments, a usage scenario, and a user study, showing that the system helps users organize numerical web evidence into provenance-linked tables and inspect uncertainty and conflicting sources.
@@ -28,7 +30,8 @@
       author = {Liu, Can and Zhu, Tengteng and Jiang, Xinyu and Wen, Xiaolin and Wang, Yong},
       journal = {IEEE Transactions on Visualization and Computer Graphics},
       year = {2026},
-      note = {accepted}
+      pages = {1--14},
+      doi = {10.1109/TVCG.2026.3757169}
     }
   type:
     - Journal
