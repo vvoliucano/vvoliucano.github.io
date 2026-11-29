@@ -103,26 +103,26 @@
     - Shiwei Chen
     - Zhibang Jiang
     - Yong Wang
-  venue: "arXiv preprint arXiv:2509.08444"
-  year: "2025"
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  venue_tags:
+    - TVCG
+  year: "2026"
+  accept: true
   type:
-    - preprint
+    - Journal
   highlight: 2
   image: 25_glyphweaver.png
-  pdf: /assets/paper/25-glyphweaver.pdf
-  doi: 10.48550/arXiv.2509.08444
+  pdf: https://arxiv.org/pdf/2509.08444v3
   arxiv: "2509.08444"
   primaryClass: cs.HC
   link: https://glyphweaver.github.io/
   bibtex: |
-    @misc{liu2025glyphweaver,
+    @article{liu2026glyphweaver,
       title = {GlyphWeaver: Unlocking Glyph Design Creativity with Uniform Glyph DSL and AI},
       author = {Can Liu and Shiwei Chen and Zhibang Jiang and Yong Wang},
-      year = {2025},
-      eprint = {2509.08444},
-      archivePrefix = {arXiv},
-      primaryClass = {cs.HC},
-      url = {https://arxiv.org/abs/2509.08444}
+      journal = {IEEE Transactions on Visualization and Computer Graphics},
+      year = {2026},
+      note = {accepted}
     }
 
 - id: proteus
