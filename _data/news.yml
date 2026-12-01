@@ -1,4 +1,10 @@
 # Dates use YYYY-MM. Both homepages show the newest entries first.
+- date: "2026-12"
+  message: "GlyphWeaver is accepted by IEEE Transactions on Visualization and Computer Graphics."
+  message_zh: "GlyphWeaver 被 IEEE Transactions on Visualization and Computer Graphics 录用。"
+  publication_id: glyphweaver
+  publication_name: "GlyphWeaver"
+
 - date: "2026-11"
   message: "DataRecycle is accepted by IEEE Transactions on Visualization and Computer Graphics."
   message_zh: "DataRecycle 被 IEEE Transactions on Visualization and Computer Graphics 录用。"

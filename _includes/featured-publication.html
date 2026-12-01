@@ -20,7 +20,7 @@
 
     {% for award in pub.awards %}
       <span class="award-badge award-{% if award == "Best Paper Award" %}best{% else %}honor{% endif %}">
-        <i class="fas fa-{% if award == "Best Paper Award" %}trophy{% else %}award{% endif %}"></i> {{ award }}
+        <i class="fas fa-{% if award == "Best Paper Award" %}trophy{% else %}award{% endif %}"></i> {% if include.lang == "zh" and site.data.award[award] %}{{ site.data.award[award] }}{% else %}{{ award }}{% endif %}
       </span>
     {% endfor %}
 
