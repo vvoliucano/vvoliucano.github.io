@@ -1,3 +1,38 @@
+- id: glyphweaver
+  title: "GlyphWeaver: Unlocking Glyph Design Creativity with Uniform Glyph DSL and AI"
+  topics:
+    - Expressivity
+    - AI4Vis
+    - Human-AI
+  authors:
+    - Can Liu
+    - Shiwei Chen
+    - Zhibang Jiang
+    - Yong Wang
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  venue_tags:
+    - TVCG
+  year: "2026"
+  early_access: true
+  doi: 10.1109/TVCG.2026.3759284
+  type:
+    - Journal
+  highlight: 2
+  image: 25_glyphweaver.png
+  pdf: https://arxiv.org/pdf/2509.08444v3
+  arxiv: "2509.08444"
+  primaryClass: cs.HC
+  link: https://glyphweaver.github.io/
+  bibtex: |
+    @article{liu2026glyphweaver,
+      title = {GlyphWeaver: Unlocking Glyph Design Creativity with Uniform Glyph DSL and AI},
+      author = {Can Liu and Shiwei Chen and Zhibang Jiang and Yong Wang},
+      journal = {IEEE Transactions on Visualization and Computer Graphics},
+      year = {2026},
+      note = {Early Access},
+      doi = {10.1109/TVCG.2026.3759284}
+    }
+
 - id: datarecycle
   title: "DataRecycle: Trustworthy Distillation of Structured Data from Scattered Web Evidence"
   topics:
@@ -95,41 +130,6 @@
   pdf: "https://arxiv.org/pdf/2601.17736.pdf"
   type:
     - Conference
-
-- id: glyphweaver
-  title: "GlyphWeaver: Unlocking Glyph Design Creativity with Uniform Glyph DSL and AI"
-  topics:
-    - Expressivity
-    - AI4Vis
-    - Human-AI
-  authors:
-    - Can Liu
-    - Shiwei Chen
-    - Zhibang Jiang
-    - Yong Wang
-  venue: IEEE Transactions on Visualization and Computer Graphics
-  venue_tags:
-    - TVCG
-  year: "2026"
-  early_access: true
-  doi: 10.1109/TVCG.2026.3759284
-  type:
-    - Journal
-  highlight: 2
-  image: 25_glyphweaver.png
-  pdf: https://arxiv.org/pdf/2509.08444v3
-  arxiv: "2509.08444"
-  primaryClass: cs.HC
-  link: https://glyphweaver.github.io/
-  bibtex: |
-    @article{liu2026glyphweaver,
-      title = {GlyphWeaver: Unlocking Glyph Design Creativity with Uniform Glyph DSL and AI},
-      author = {Can Liu and Shiwei Chen and Zhibang Jiang and Yong Wang},
-      journal = {IEEE Transactions on Visualization and Computer Graphics},
-      year = {2026},
-      note = {Early Access},
-      doi = {10.1109/TVCG.2026.3759284}
-    }
 
 - id: proteus
   title: "Proteus: Shapeshifting Desktop Visualizations for Mobile via Multi-level Intelligent Adaptation"
