@@ -186,7 +186,7 @@ title: CV
             {% if pub.volume %}
               {{pub.volume}}({{pub.number}}):{{pub.pages}}, 
             {%- endif -%}
-            {% if pub.accept %}Accepted, {% endif %}
+            {% include publication-status.html pub=pub %}
             {{pub.year}}.
             <!-- {% if pub.venue_label %}({% for label in pub.venue_label %}{{label}}{% unless forloop.last %}, {% endunless %}{% endfor %}){%- endif -%} -->
           </div>
@@ -201,7 +201,7 @@ title: CV
             {% if pub.pages %}pages {{pub.pages}}, {% endif %}
             {% if pub.location %}{{pub.location}}, {% endif %}
             {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-            {% if pub.accept %}Accepted, {% endif %}
+            {% include publication-status.html pub=pub %}
             {% if pub.type[0]=="Poster" %}Poster, {% endif %}
             {% if pub.type[0]=="Notes" %}Notes, {% endif %}
             {{pub.year}}.
@@ -230,7 +230,7 @@ title: CV
           {% if pub.volume %}
             {{pub.volume}}({{pub.number}}):{{pub.pages}}, 
           {%- endif -%}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% include publication-status.html pub=pub %}
           {{pub.year}}.
         {% elsif pub.type[0] == "Conference" %}
           In <i>Proceedings of {{pub.venue}}.</i>
@@ -238,7 +238,7 @@ title: CV
           {% if pub.pages %}pages {{pub.pages}}, {% endif %}
           {% if pub.location %}{{pub.location}}, {% endif %}
           {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% include publication-status.html pub=pub %}
           {% if pub.type[0]=="Poster" %}Poster, {% endif %}
           {% if pub.type[0]=="Notes" %}Notes, {% endif %}
           {{pub.year}}.
@@ -249,7 +249,7 @@ title: CV
           {% if pub.pages %}pages {{pub.pages}}, {% endif %}
           {% if pub.location %}{{pub.location}}, {% endif %}
           {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% include publication-status.html pub=pub %}
           {{pub.year}}.
         {%- endif -%}
         </div>
@@ -293,7 +293,7 @@ title: CV
               {{pub.volume}}({{pub.number}}):{{pub.pages}}, 
             {%- endif -%}
             {% if pub.status %}<b>{{pub.status}}</b>. {% endif %}
-            {% if pub.accept %}Accepted, {% endif %}
+            {% include publication-status.html pub=pub %}
             {% if pub.year %}{{pub.year}}. {% endif %}
             <!-- {% if pub.venue_label %}({% for label in pub.venue_label %}{{label}}{% unless forloop.last %}, {% endunless %}{% endfor %}){%- endif -%} -->
           </div>
@@ -308,7 +308,7 @@ title: CV
             {% if pub.pages %}pages {{pub.pages}}, {% endif %}
             {% if pub.location %}{{pub.location}}, {% endif %}
             {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-            {% if pub.accept %}Accepted, {% endif %}
+            {% include publication-status.html pub=pub %}
             {% if pub.type[0]=="Poster" %}Poster, {% endif %}
             {% if pub.type[0]=="Notes" %}Notes, {% endif %}
             {{pub.year}}.

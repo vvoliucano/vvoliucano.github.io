@@ -17,6 +17,7 @@
   year: "2026"
   pages: 1-14
   doi: 10.1109/TVCG.2026.3757169
+  early_access: true
   image: 26_datarecycle.png
   highlight: 1
   pdf: https://arxiv.org/pdf/2611.29206
@@ -110,7 +111,8 @@
   venue_tags:
     - TVCG
   year: "2026"
-  accept: true
+  early_access: true
+  doi: 10.1109/TVCG.2026.3759284
   type:
     - Journal
   highlight: 2
@@ -125,7 +127,8 @@
       author = {Can Liu and Shiwei Chen and Zhibang Jiang and Yong Wang},
       journal = {IEEE Transactions on Visualization and Computer Graphics},
       year = {2026},
-      note = {accepted}
+      note = {Early Access},
+      doi = {10.1109/TVCG.2026.3759284}
     }
 
 - id: proteus

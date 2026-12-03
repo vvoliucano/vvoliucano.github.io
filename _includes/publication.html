@@ -22,8 +22,8 @@
             {{pub.volume}}({{pub.number}}):{{pub.pages}}, 
           {% elsif pub.pages %}
             pp. {{pub.pages}},
-          {%- endif -%}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% endif %}
+          {% include publication-status.html pub=pub %}
           {{pub.year}}.
         {% elsif pub.type[0] == "Conference" %}
           In <i>Proceedings of {{pub.venue}}.</i>
@@ -31,7 +31,7 @@
           {% if pub.pages %}pages {{pub.pages}}, {% endif %}
           {% if pub.location %}{{pub.location}}, {% endif %}
           {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% include publication-status.html pub=pub %}
           {{pub.year}}.
         {% elsif pub.type[0] == "Poster" %}
           In <i>Poster Proceedings of {{pub.venue}}.</i>
@@ -39,7 +39,7 @@
           {% if pub.pages %}pages {{pub.pages}}, {% endif %}
           {% if pub.location %}{{pub.location}}, {% endif %}
           {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% include publication-status.html pub=pub %}
           Poster, {{pub.year}}.
         {% elsif pub.type[0] == "preprint" %}
           Preprint, {{pub.year}}.

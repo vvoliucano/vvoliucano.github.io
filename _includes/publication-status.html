@@ -1,0 +1,6 @@
+{%- assign status_separator = include.separator | default: ", " -%}
+{%- if include.pub.early_access -%}
+  {{- "Early Access" | append: status_separator -}}
+{%- elsif include.pub.accept -%}
+  {{- "Accepted" | append: status_separator -}}
+{%- endif -%}

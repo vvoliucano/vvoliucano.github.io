@@ -30,7 +30,7 @@ permalink: /projects/datarecycle/
     <header class="paper-header">
       <h1><span class="paper-name">DataRecycle</span><span class="paper-subtitle">{{ paper.title | remove_first: 'DataRecycle: ' | escape }}</span></h1>
       <p class="authors">{% for author in paper.authors %}<span>{% include person.html person=author %}</span>{% unless forloop.last %}<span class="author-separator">, </span>{% endunless %}{% endfor %}</p>
-      <p class="venue">{{ paper.venue | escape }} <span class="status">{% if paper.accept %}Accepted · {% endif %}{{ paper.year }}{% if paper.pages %} · pp. {{ paper.pages | replace: '-', '–' }}{% endif %}</span></p>
+      <p class="venue">{{ paper.venue | escape }} <span class="status">{% include publication-status.html pub=paper separator=" · " %}{{ paper.year }}{% if paper.pages %} · pp. {{ paper.pages | replace: '-', '–' }}{% endif %}</span></p>
       <div class="paper-links">
         <a class="button primary" href="{{ paper.pdf | relative_url }}" target="_blank" rel="noopener">Paper PDF</a>
         {% if paper.doi %}<a class="button" href="{% unless paper.doi contains '://' %}https://doi.org/{% endunless %}{{ paper.doi | escape }}" target="_blank" rel="noopener">DOI</a>{% endif %}

@@ -372,7 +372,7 @@ AI 支持的数据构建与智能可视分析流程。
             {% if pub.volume %}
             {{pub.volume}}({{pub.number}}):{{pub.pages}},
             {%- endif -%}
-            {% if pub.accept %}Accepted, {% endif %}
+            {% include publication-status.html pub=pub %}
             {{pub.year}}. {% if pub.venue_label %}({% for label in pub.venue_label %}{{label}}{% unless forloop.last %},
             {% endunless %}{% endfor %}{% if pub.zh_venue_label %}, {% for label in pub.zh_venue_label %}{{label}}{%
             unless forloop.last %}, {% endunless %}{% endfor %}{%- endif -%}){%- endif -%}
@@ -391,7 +391,7 @@ AI 支持的数据构建与智能可视分析流程。
             {% if pub.pages %}pages {{pub.pages}}, {% endif %}
             {% if pub.location %}{{pub.location}}, {% endif %}
             {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-            {% if pub.accept %}Accepted, {% endif %}
+            {% include publication-status.html pub=pub %}
             {% if pub.type[0]=="Poster" %}Poster, {% endif %}
             {% if pub.type[0]=="Notes" %}Notes, {% endif %}
             {{pub.year}}. {% if pub.venue_label %}({% for label in pub.venue_label %}{{label}}{% unless forloop.last %},
@@ -439,7 +439,7 @@ AI 支持的数据构建与智能可视分析流程。
             {{pub.volume}}({{pub.number}}):{{pub.pages}},
             {%- endif -%}
             <!-- {% if pub.status_zh %}(<b>{{pub.status_zh}}</b>), {% endif %} -->
-            {% if pub.accept %}Accepted, {% endif %}
+            {% include publication-status.html pub=pub %}
             {% if pub.year %}{{pub.year}}. {% endif %}
           </div>
         </div>
@@ -455,7 +455,7 @@ AI 支持的数据构建与智能可视分析流程。
             {% if pub.pages %}pages {{pub.pages}}, {% endif %}
             {% if pub.location %}{{pub.location}}, {% endif %}
             {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-            {% if pub.accept %}Accepted, {% endif %}
+            {% include publication-status.html pub=pub %}
             {% if pub.type[0]=="Poster" %}Poster, {% endif %}
             {% if pub.type[0]=="Notes" %}Notes, {% endif %}
             {{pub.year}}. {% if pub.venue_label %}({% for label in pub.venue_label %}{{label}}{% unless forloop.last %},
@@ -485,7 +485,7 @@ AI 支持的数据构建与智能可视分析流程。
           {% if pub.volume %}
             {{pub.volume}}({{pub.number}}):{{pub.pages}}, 
           {%- endif -%}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% include publication-status.html pub=pub %}
           {{pub.year}}.
         {% elsif pub.type[0] == "Conference" %}
           In <i>Proceedings of {{pub.venue}}.</i>
@@ -493,7 +493,7 @@ AI 支持的数据构建与智能可视分析流程。
           {% if pub.pages %}pages {{pub.pages}}, {% endif %}
           {% if pub.location %}{{pub.location}}, {% endif %}
           {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% include publication-status.html pub=pub %}
           {% if pub.type[0]=="Poster" %}Poster, {% endif %}
           {% if pub.type[0]=="Notes" %}Notes, {% endif %}
           {{pub.year}}.
@@ -503,7 +503,7 @@ AI 支持的数据构建与智能可视分析流程。
           {% if pub.pages %}pages {{pub.pages}}, {% endif %}
           {% if pub.location %}{{pub.location}}, {% endif %}
           {% if pub.venue_dates %}{{pub.venue_dates}}, {% endif %}
-          {% if pub.accept %}Accepted, {% endif %}
+          {% include publication-status.html pub=pub %}
           {% if pub.type[0]=="Poster" %}Poster, {% endif %}
           {% if pub.type[0]=="Notes" %}Notes, {% endif %}
           {{pub.year}}.
